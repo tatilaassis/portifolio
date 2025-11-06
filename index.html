@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Meu Portfólio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background-color: #6b84df;
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        nav {
+            background-color: #7387e8;
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            padding: 1rem 0;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: #8a98ee;
+        }
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        section {
+            margin-bottom: 3rem;
+        }
+        h2 {
+            border-bottom: 3px solid #648af3;
+            padding-bottom: 0.5rem;
+            color: #6884ea;
+        }
+        .about p {
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+        .project-card {
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        .project-card h3 {
+            margin-top: 0;
+            color: #9c8dfc;
+        }
+        footer {
+            background-color: #70a4ff;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 0.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Meu Nome</h1>
+    <p>Desenvolvedor Web & Designer</p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre Mim</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<main>
+    <section id="sobre" class="about">
+        <h2>Sobre Mim</h2>
+        <p>Sou estudante do ensino médio na <span>[translate:escola Raul Brandão de Castro - Escola do Futuro]</span>. Além das aulas regulares, faço diversos cursos que enriquecem minha formação. Um benefício importante é a bolsa de estudos oferecida, que auxilia os alunos no seu desenvolvimento acadêmico e proporciona suporte adicional.</p>
+        <p>Essa vivência tem contribuído muito para meu crescimento pessoal e educacional, pois além do aprendizado teórico, tenho acesso a conteúdos práticos e um ambiente que valoriza o desenvolvimento integral do estudante.</p>
+    </section>
+
+    <section id="projetos" class="projects">
+        <h2>Projetos</h2>
+        <div class="project-card">
+            <h3>Projeto 1</h3>
+            <p>Descrição breve do projeto 1 que mostra minhas habilidades em HTML, CSS e JavaScript.</p>
+        </div>
+        <div class="project-card">
+            <h3>Projeto 2</h3>
+            <p>Projeto 2 focado em desenvolvimento front-end responsivo com design moderno e intuitivo.</p>
+        </div>
+        <div class="project-card">
+            <h3>Projeto 3</h3>
+            <p>Aplicativo web integrando APIs diversas para funcionalidades interativas e dinâmicas.</p>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Você pode me encontrar nas redes sociais ou enviar um e-mail para <a href="mailto:tatilaassis3@gmail.com">tatilaassis3@gmail.com</a>.</p>
+    </section>
+</main>
+
+<footer><a href="https://github.com/taty-design">GitHub</a>
+    <p>© 2025 Meu Nome. design taty.</p>
+</footer>
+
+</body>
+</html>
